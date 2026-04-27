@@ -1,8 +1,8 @@
-import React from 'react'
+import StopWatch from './components/StopWatch'
 
 function App() {
   return (
-    <div>Hello World</div>
+    <StopWatch />
   )
 }
 
