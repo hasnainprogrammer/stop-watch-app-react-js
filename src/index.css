@@ -1,0 +1,128 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Glass Card */
+.stopwatch-card {
+    width: 420px;
+    padding: 40px;
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.6),
+        inset 0 0 20px rgba(255, 255, 255, 0.05);
+
+    text-align: center;
+}
+
+/* Title */
+.title {
+    color: #e2e8f0;
+    font-size: 28px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Time Display */
+.time-display {
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 40px;
+
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.seconds {
+    font-size: 80px;
+}
+
+.milliseconds {
+    font-size: 40px;
+}
+
+.colon {
+    margin: 0 10px;
+    opacity: 0.7;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* Base button */
+.btn {
+    flex: 1;
+    padding: 14px;
+    border-radius: 999px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Primary button */
+.primary {
+    color: white;
+}
+
+/* Start state */
+.start {
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    box-shadow: 0 5px 20px rgba(34, 197, 94, 0.4);
+}
+
+.start:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(34, 197, 94, 0.6);
+}
+
+/* Stop state */
+.stop {
+    background: linear-gradient(135deg, #ef4444, #f87171);
+    box-shadow: 0 5px 20px rgba(239, 68, 68, 0.4);
+}
+
+.stop:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(239, 68, 68, 0.6);
+}
+
+/* Secondary button */
+.secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: #cbd5f5;
+    backdrop-filter: blur(10px);
+}
+
+.secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Click effect */
+.btn:active {
+    transform: scale(0.96);
+}
